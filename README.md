@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Digital Print Suvidha
 
 A Next.js web app for queuing digital printing jobs at Suvidha centers.
@@ -29,6 +28,3 @@ Open [http://localhost:3000](http://localhost:3000) to queue a print job.
   "copies": 2
 }
 ```
-=======
-# digitalprintsuvidha
->>>>>>> origin/main
