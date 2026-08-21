@@ -7,3 +7,12 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Cloud Agent development
+
+- Install dependencies with `npm ci`.
+- Start the dev server with `npm run dev -- --hostname 0.0.0.0 --port 3000` (also started automatically via `.cursor/environment.json` terminals).
+- The app runs at `http://localhost:3000`.
+- Lint: `npm run lint`
+- Build: `npm run build`
+- Create a print job: `curl -X POST http://localhost:3000/api/print-jobs -H 'Content-Type: application/json' -d '{"documentName":"Aadhaar Card","copies":2}'`
